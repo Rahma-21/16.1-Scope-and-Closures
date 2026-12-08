@@ -13,3 +13,25 @@
 // ["Milk", "Bread"]
 
 // your code
+function makeList() {
+    let arr =[];
+    return {
+        add: (item)=> arr.push(item), 
+        count: ()=> arr.length,
+        getAll: ()=> {
+            const copyArray = arr.slice();
+             return copyArray;
+        },
+    }
+}
+
+const listOfArray = makeList();
+listOfArray.add("Milk")
+listOfArray.add("Bread")
+console.log(listOfArray.count());
+const copy2 = listOfArray.getAll();
+copy2.push("Eggs");
+console.log(listOfArray.count());
+console.log(listOfArray.getAll());
+
+
