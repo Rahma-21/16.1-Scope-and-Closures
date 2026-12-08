@@ -11,3 +11,24 @@
 // 3
 
 // your code
+function makeCounter(){
+    let counter=0;
+
+      return function () {
+        counter++;
+        return counter;
+      };
+    
+}
+const a =makeCounter();
+console.log(a());
+
+
+// function makeCounter() {
+//   let count = 0;
+
+//   return () => {
+//     count++;
+//     return count;
+//   };
+// }

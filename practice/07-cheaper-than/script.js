@@ -16,3 +16,21 @@ const products = [
 ];
 
 // your code
+function cheaperThan(limit) {
+  return function (product){
+    return product.price < limit;
+  }
+  
+
+
+}
+const res = products.filter(cheaperThan(10)).map.map((p) => p.name);
+const res1 = products.filter(cheaperThan(20)).map.map((p) => p.name);
+
+console.log(res());
+console.log(res1());
+
+
+// const cho = (limit) => (product) => product.price < limit;
+
+

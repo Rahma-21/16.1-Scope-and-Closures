@@ -11,6 +11,17 @@ const price = 20;
 
 if (price > 10) {
   const message = "Expensive";
+  console.log(message);
+
 }
 
-console.log(message);
+
+// const price = 20;
+
+// if (price > 10) {
+//   const message = "Expensive";
+
+
+// }
+
+// console.log(message);

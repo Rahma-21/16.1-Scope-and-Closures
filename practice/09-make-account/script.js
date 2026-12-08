@@ -12,3 +12,18 @@
 // 120
 
 // your code
+ function makeAccount(balance){
+    
+    return {
+        deposit: (money) =>  balance+=money,
+        withdraw: (amount) =>{
+
+            if(amount > balance) return false;
+             balance-=amount;
+              return true;
+
+            },
+        getBalance: () => balance, 
+
+    }
+ }

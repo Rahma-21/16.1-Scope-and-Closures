@@ -9,7 +9,7 @@
 // A: 2
 // B: 1
 // A: 3
-
+// let count = 0;
 function makeCounter() {
   let count = 0;
 
@@ -20,3 +20,10 @@ function makeCounter() {
 }
 
 // your code
+const a = makeCounter();
+const b = makeCounter();
+
+console.log(a())
+console.log(a())
+console.log(b())
+console.log(a())

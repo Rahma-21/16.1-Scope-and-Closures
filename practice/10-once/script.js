@@ -11,3 +11,8 @@
 const sayHi = () => console.log("Hi!");
 
 // your code
+// const once = (callback) => () =>
+
+function once(callback) {
+ 
+}
