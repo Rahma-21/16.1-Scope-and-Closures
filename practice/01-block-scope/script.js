@@ -8,20 +8,9 @@
 // Expensive
 
 const price = 20;
+const message = "Expensive";
 
 if (price > 10) {
-  const message = "Expensive";
-  console.log(message);
 
 }
-
-
-// const price = 20;
-
-// if (price > 10) {
-//   const message = "Expensive";
-
-
-// }
-
-// console.log(message);
+ console.log(message);

@@ -17,4 +17,4 @@ function priceWithDiscount(price){
     return price - (discount * price);
 
 }
-priceWithDiscount(100);
+console.log(priceWithDiscount(100));

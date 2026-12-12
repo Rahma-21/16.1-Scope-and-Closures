@@ -24,8 +24,8 @@ function cheaperThan(limit) {
 
 
 }
-const res = products.filter(cheaperThan(10)).map.map((p) => p.name);
-const res1 = products.filter(cheaperThan(20)).map.map((p) => p.name);
+const res = products.filter(cheaperThan(10)).map((p) => p.name);
+const res1 = products.filter(cheaperThan(20)).map((p) => p.name);
 
 console.log(res());
 console.log(res1());
